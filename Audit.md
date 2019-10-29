@@ -1,5 +1,3 @@
-# Audit
-
 In order to scale our application which means making the application serve more users, a performance analysis was made on: http://todolistme.net/ to identify potential areas of improvement and new features.
 
 ## Get started
