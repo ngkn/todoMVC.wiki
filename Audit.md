@@ -1,6 +1,6 @@
 In order to scale our application which means making the application serve more users, a performance analysis was made on: http://todolistme.net/ to identify potential areas of improvement and new features.
 
-## Get started
+## Getting started
 All the tests were done with the Chrome DevTools in Incognito Mode to avoid noise in the performance measurements.
 Storage was also deleted before loading the page which is essentially how first time visitors experience the site.
 
