@@ -1,10 +1,16 @@
 [Home](https://github.com/ngkn/todo-list/wiki)
 
 [Audit](https://github.com/ngkn/todo-list/wiki/Audit)
-
-* [Get started](https://github.com/ngkn/todo-list/wiki/Audit#get-started)
+* [Getting started](https://github.com/ngkn/todo-list/wiki/Audit#get-started)
 * [Analyzing performance](https://github.com/ngkn/todo-list/wiki/Audit#analyzing-performance)
   * [Desktop](https://github.com/ngkn/todo-list/wiki/Audit#desktop)
   * [Mobile](https://github.com/ngkn/todo-list/wiki/Audit#mobile-devices)
 * [Comparison](https://github.com/ngkn/todo-list/wiki/Audit#comparison)
 * [Optimize website speed](https://github.com/ngkn/todo-list/wiki/Audit#optimize-website-speed)
+
+[Functional documentation](https://github.com/ngkn/todoMVC/wiki/Functional-documentation)
+* [Getting started](https://github.com/ngkn/todoMVC/wiki/Functional-documentation#getting-started)
+* [Add a task](https://github.com/ngkn/todoMVC/wiki/Functional-documentation#add-a-task)
+* [Edit a task](https://github.com/ngkn/todoMVC/wiki/Functional-documentation#edit-a-task)
+* [Active and completed tasks](https://github.com/ngkn/todoMVC/wiki/Functional-documentation#active-and-completed-tasks)
+* [Delete a task](https://github.com/ngkn/todoMVC/wiki/Functional-documentation#delete-a-task)
